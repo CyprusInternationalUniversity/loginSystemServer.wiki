@@ -11,5 +11,6 @@ Building on LoopBack's success as an open-source Node.js framework, IBM API Conn
 
 # Loopback Core
 
-You can see the core concept as shown blow in the image to learn about core please visit core page 
+You can see the core concept as shown blow in the image to learn about core please visit core page
+ 
 ![](https://loopback.io/images/overview/loopback-flow.png)
