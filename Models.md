@@ -1,16 +1,4 @@
-* Models
-   - Built-in models
-   - Custom models
-   - Model relations
-   - Model create, retrieve, update, and delete operations
-* Application logic
-   - Middleware phases
-* Data sources and connectors
-* LoopBack components
 
-
-
-# Models
 Models are at the heart of LoopBack, and represent back-end data sources such as databases or other back end services (REST, SOAP, and so on). LoopBack models are JavaScript objects with both Node and REST APIs.
 
 A key powerful feature of LoopBack is that when you define a model it automatically comes with a predefined REST API with a full set of create, read, update, and delete operations.  
