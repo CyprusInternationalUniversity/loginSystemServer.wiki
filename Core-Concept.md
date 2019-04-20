@@ -20,7 +20,7 @@ You can add custom application logic in several ways; you can:
 You can add code to[ validate data](https://loopback.io/doc/en/lb3/Validating-model-data.html)before saving it to the model and back-end data store.
 
 Middleware phases
-Middleware refers to functions executed when HTTP requests are made to REST endpoints. Since LoopBack is based on Express, LoopBack middleware is the same as Express middleware. However, LoopBack adds the concept of phases, to clearly define the order in which middleware is called. Using phases helps to avoid ordering issues that can occur with standard Express middleware.
+Middleware refers to functions executed when HTTP requests are made to REST endpoints. Since LoopBack is based on [ Express](http://expressjs.com/), LoopBack middleware is the same as [Express middleware](http://expressjs.com/en/guide/using-middleware.html). However, LoopBack adds the concept of phases, to clearly define the order in which middleware is called. Using phases helps to avoid ordering issues that can occur with standard Express middleware.
 
-See Defining middleware for more information
+See [Defining middleware ](https://loopback.io/doc/en/lb3/Defining-middleware.html) for more information
 
