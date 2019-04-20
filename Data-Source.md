@@ -5,5 +5,5 @@
 
 LoopBack generalizes backend services such as databases, REST APIs, SOAP web services, and storage services as data sources.
 
-Data sources are backed by connectors that then communicate directly with the database or other back-end service. Applications don’t use connectors directly, rather they go through data sources using the  DataSource and  PersistedModel APIs.
+Data sources are backed by connectors that then communicate directly with the database or other back-end service. Applications don’t use connectors directly, rather they go through data sources using the  [ DataSource](https://apidocs.loopback.io/loopback-datasource-juggler/#datasource) and  [PersistedModel](http://apidocs.loopback.io/loopback/#persistedmodel) APIs.
 
