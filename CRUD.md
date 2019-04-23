@@ -13,4 +13,4 @@ The first reference to CRUD operations came from Haim Kilov in 1990 in an articl
 * UPDATE procedures: Executes an UPDATE statement on the table based on the specified primary key for a record within the WHERE clause of the statement.
 * DELETE procedures: Deletes a specified row in the WHERE clause.
 
-We will see CRUD in action on [APT page](https://github.com/CyprusInternationalUniversity/loginSystemServer/wiki/API-Endpoints)
+We will see CRUD in action on [API page](https://github.com/CyprusInternationalUniversity/loginSystemServer/wiki/API-Endpoints)
